@@ -1,0 +1,14 @@
+# ===== 本地开发 / Claude Code 路由与启动器（不是游戏的一部分，不上传）=====
+.claude/
+.workbuddy/
+start-claude-code.bat
+start-claude-code.ps1
+start-claude-code-ccswitch.bat
+patch-ccr.js
+
+# ===== 测试素材 =====
+agnes-test-cat.png
+
+# ===== 系统文件 =====
+Thumbs.db
+.DS_Store

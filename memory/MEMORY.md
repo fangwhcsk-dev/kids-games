@@ -1,0 +1,3 @@
+- [键盘小勇士游戏](keyboard-game.md) — 儿童键盘键位练习 HTML 游戏
+- [字母射手3D](shooter3d-game.md) — 3D 字母飞机射击游戏
+- [字母射手CLI](shooter3d-cli-game.md) — Claude Code 终端命令行版

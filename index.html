@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>快乐字母 · 儿童游戏合集</title>
+  <meta name="description" content="免费的儿童教育小游戏合集：字母射手 3D、键盘小勇士。练键盘、认字母，寓教于乐。" />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+      background:linear-gradient(160deg,#fff4e6 0%,#ffe0e6 50%,#e6f0ff 100%);color:#333;
+      display:flex;flex-direction:column;align-items:center;padding:32px 16px}
+    .hero{text-align:center;margin:24px 0 36px}
+    .hero .logo{font-size:56px;margin-bottom:8px}
+    .hero h1{font-size:34px;color:#ff5e62;letter-spacing:1px}
+    .hero p{margin-top:10px;font-size:16px;color:#777}
+    .lang-switch{display:inline-block;margin-top:16px;font-size:14px;color:#3d6eff;
+      text-decoration:none;border:1px solid #3d6eff;border-radius:999px;padding:6px 18px;
+      transition:background .2s ease}
+    .lang-switch:hover{background:rgba(61,110,255,.1)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,320px));gap:24px;width:100%;
+      max-width:720px;justify-content:center}
+    .card{background:#fff;border-radius:24px;padding:28px 24px;text-align:center;
+      box-shadow:0 12px 32px rgba(0,0,0,.08);transition:transform .2s ease,box-shadow .2s ease;
+      text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center}
+    .card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(0,0,0,.14)}
+    .card .ico{font-size:64px;margin-bottom:14px}
+    .card h2{font-size:22px;margin-bottom:8px}
+    .card p{font-size:14px;color:#888;line-height:1.6;flex:1}
+    .card .play{margin-top:18px;display:inline-block;background:linear-gradient(135deg,#ff8a3d,#ff5e62);
+      color:#fff;font-weight:700;padding:11px 30px;border-radius:999px;font-size:15px;
+      box-shadow:0 6px 16px rgba(255,94,98,.4)}
+    .tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;margin-top:10px}
+    .tag.online{background:#e6f0ff;color:#3d6eff}
+    .tag.offline{background:#e9f9ee;color:#1faa5a}
+    footer{margin-top:44px;font-size:13px;color:#aaa;text-align:center;line-height:1.8}
+    footer a{color:#ff5e62;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="logo">🎮✨</div>
+    <h1>快乐字母 · 儿童游戏合集</h1>
+    <p>寓教于乐 · 免费畅玩 · 手机电脑都能开</p>
+    <a class="lang-switch" href="index-en.html">🌐 English Version</a>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="shooter3d.html">
+      <div class="ico">✈️</div>
+      <h2>字母射手 3D</h2>
+      <p>驾驶飞机在 3D 星空里射击字母，三种场景、BOSS 战、升级系统，边玩边熟悉键盘。</p>
+      <span class="tag online">需要联网</span>
+      <span class="play">开始游戏 →</span>
+    </a>
+
+    <a class="card" href="keyboard-game.html">
+      <div class="ico">⌨️</div>
+      <h2>键盘小勇士</h2>
+      <p>A–Z 键位练习，虚拟键盘高亮指引、左右手分区、星级与庆祝特效，适合幼儿启蒙。</p>
+      <span class="tag offline">纯本地可玩</span>
+      <span class="play">开始游戏 →</span>
+    </a>
+  </div>
+
+  <footer>
+    为孩子而做 · 如果喜欢，欢迎在游戏内点「☕ 支持开发」请作者喝杯咖啡<br/>
+    © 快乐字母 · 免费分享
+  </footer>
+</body>
+</html>

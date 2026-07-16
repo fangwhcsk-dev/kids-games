@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Letters · Kids Game Pack</title>
+  <meta name="description" content="Free educational mini-games for kids: Letter Shooter 3D and Keyboard Hero. Learn the alphabet and the keyboard through play." />
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{min-height:100vh;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+      background:linear-gradient(160deg,#fff4e6 0%,#ffe0e6 50%,#e6f0ff 100%);color:#333;
+      display:flex;flex-direction:column;align-items:center;padding:32px 16px}
+    .hero{text-align:center;margin:24px 0 36px}
+    .hero .logo{font-size:56px;margin-bottom:8px}
+    .hero h1{font-size:34px;color:#ff5e62;letter-spacing:1px}
+    .hero p{margin-top:10px;font-size:16px;color:#777}
+    .lang-switch{display:inline-block;margin-top:16px;font-size:14px;color:#3d6eff;
+      text-decoration:none;border:1px solid #3d6eff;border-radius:999px;padding:6px 18px;
+      transition:background .2s ease}
+    .lang-switch:hover{background:rgba(61,110,255,.1)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,320px));gap:24px;width:100%;
+      max-width:720px;justify-content:center;margin-top:8px}
+    .card{background:#fff;border-radius:24px;padding:28px 24px;text-align:center;
+      box-shadow:0 12px 32px rgba(0,0,0,.08);transition:transform .2s ease,box-shadow .2s ease;
+      text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center}
+    .card:hover{transform:translateY(-6px);box-shadow:0 20px 44px rgba(0,0,0,.14)}
+    .card .ico{font-size:64px;margin-bottom:14px}
+    .card h2{font-size:22px;margin-bottom:8px}
+    .card p{font-size:14px;color:#888;line-height:1.6;flex:1}
+    .card .play{margin-top:18px;display:inline-block;background:linear-gradient(135deg,#ff8a3d,#ff5e62);
+      color:#fff;font-weight:700;padding:11px 30px;border-radius:999px;font-size:15px;
+      box-shadow:0 6px 16px rgba(255,94,98,.4)}
+    .tag{display:inline-block;font-size:12px;padding:3px 10px;border-radius:999px;margin-top:10px}
+    .tag.online{background:#e6f0ff;color:#3d6eff}
+    .tag.offline{background:#e9f9ee;color:#1faa5a}
+    footer{margin-top:44px;font-size:13px;color:#aaa;text-align:center;line-height:1.8}
+    footer a{color:#ff5e62;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="logo">🎮✨</div>
+    <h1>Happy Letters · Kids Game Pack</h1>
+    <p>Learn through play · Free to play · Works on phone &amp; desktop</p>
+    <a class="lang-switch" href="index.html">🌐 中文版 / Chinese</a>
+  </div>
+
+  <div class="cards">
+    <a class="card" href="shooter3d-en.html">
+      <div class="ico">✈️</div>
+      <h2>Letter Shooter 3D</h2>
+      <p>Pilot a plane and shoot letters in a 3D starfield — three worlds, BOSS battles and an upgrade system. Get familiar with the keyboard while playing.</p>
+      <span class="tag online">Needs internet</span>
+      <span class="play">Play →</span>
+    </a>
+
+    <a class="card" href="keyboard-game-en.html">
+      <div class="ico">⌨️</div>
+      <h2>Keyboard Hero</h2>
+      <p>A–Z typing practice with a glowing virtual keyboard, left/right hand zones, star ratings and celebration effects. Great for early learners.</p>
+      <span class="tag offline">Fully offline</span>
+      <span class="play">Play →</span>
+    </a>
+  </div>
+
+  <footer>
+    Made for kids · If you like it, tap “☕ Support Dev” inside the game to buy the developer a coffee<br/>
+    © Happy Letters · Free to share
+  </footer>
+</body>
+</html>
